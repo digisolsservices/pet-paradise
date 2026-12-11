@@ -2850,7 +2850,7 @@ hr {
 
 @media (max-width: 575px) {
     .slider-area {
-        padding-top: 80px
+        padding-top: 1px
     }
 }
 
@@ -2879,7 +2879,8 @@ hr {
 
 @media (max-width: 575px) {
     .slider-area .hero__caption {
-        margin-top: 17px
+        margin-top: 1px;
+        font-weight: 700;
     }
 }
 
